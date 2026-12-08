@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono&display=swap');
+:root{--paper:#fff;--ink:#000;--button:#000}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.6 Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #000;outline-offset:4px}header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid #ccc;padding:18px 4vw;display:flex;justify-content:space-between;align-items:center;gap:20px}.logo{font:700 23px/.9 'Space Grotesk',Arial;letter-spacing:-1.5px}.logo sup{font-size:11px;vertical-align:top}nav{display:flex;gap:26px;align-items:center;font-size:13px}nav a:hover{text-decoration:underline}.pill{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;background:var(--button);border:1px solid var(--ink);border-radius:100px;padding:12px 20px;font-weight:700;color:var(--ink)}main{padding:0 4vw}.hero{padding:8vh 0 5vh}.mono,.eyebrow,small{font:400 11px/1.5 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.07em}.eyebrow{display:flex;justify-content:space-between;border-top:1px solid;padding-top:12px}h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;letter-spacing:-.055em;line-height:.98;margin:0}h1{font-size:clamp(54px,9vw,150px);margin:24px 0}h2{font-size:clamp(38px,6vw,92px)}h3{font-size:26px}.hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:30px}.hero-bottom p{max-width:470px;margin:0}.section{padding:65px 0;border-top:1px solid #aaa}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}button{font:inherit;cursor:pointer}.filters button{border:1px solid #aaa;border-radius:100px;padding:8px 15px;background:transparent;font-size:12px}.filters button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:28px 18px}.project{grid-column:span 6;min-width:0}.project:nth-child(4n+1){grid-column:span 7}.project:nth-child(4n+2){grid-column:span 5}.project[hidden]{display:none}.media{background:#fff;aspect-ratio:4/3;overflow:hidden;position:relative;display:grid;place-items:center}.media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.project:hover img{transform:scale(1.025)}.meta{display:flex;justify-content:space-between;align-items:start;padding:12px 0;gap:12px;border-bottom:1px solid #bbb}.meta p{margin:2px 0;font-size:12px}.arrow{font-size:26px}.split{display:grid;grid-template-columns:1fr 1fr;gap:6vw}.split p{max-width:550px}.services{font-size:clamp(18px,2.4vw,32px);line-height:1.6;letter-spacing:-.04em}.dark{background:var(--ink);color:var(--paper);margin:0 -4vw;padding:65px 4vw}.dark a:not(.pill){text-decoration:underline}.dark .eyebrow{margin-bottom:26px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:5vw}form{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{display:flex;flex-direction:column;gap:5px;font-size:12px}input,select,textarea{width:100%;font:inherit;background:transparent;border:1px solid #999;padding:12px;border-radius:0;color:inherit}select option{color:#000}.wide{grid-column:1/-1}textarea{min-height:110px}footer{padding:25px 4vw;display:flex;justify-content:space-between;gap:20px;font-size:12px}.case-hero{padding:45px 0}.case-hero .media{aspect-ratio:16/9}.case-hero .media img{object-fit:contain}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px}.gallery figure{margin:0;background:#fff}.gallery figure:nth-child(3n+1){grid-column:1/-1}.gallery img{width:100%;height:auto;display:block}.gallery figcaption{padding:8px 12px;font-size:11px}.gallery a{display:block}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;z-index:10;background:white;padding:10px}.team{display:flex;gap:20px;flex-wrap:wrap}.team article{flex:1;min-width:130px;border-top:1px solid #aaa;padding:15px 0}.notice{font-size:12px;color:#bbb}.missing{padding:30px;text-align:center}.project .media img{position:relative}.back{display:inline-block;margin-bottom:20px;text-decoration:underline}@media(max-width:720px){header{flex-wrap:wrap;gap:12px;padding:14px 5vw}nav{gap:14px;font-size:12px}nav .pill{padding:7px 12px}main{padding:0 5vw}.hero{padding:45px 0}.hero-bottom,.section-head{align-items:flex-start;flex-direction:column}.grid{display:block}.project{display:block;margin-bottom:24px}.project[hidden]{display:none}.split,.contact-grid{grid-template-columns:1fr}.section{padding:42px 0}.dark{margin:0 -5vw;padding:42px 5vw}.gallery{grid-template-columns:1fr}.gallery figure{grid-column:1!important}form{grid-template-columns:1fr}footer{flex-wrap:wrap}.eyebrow{gap:15px}.case-hero .media{aspect-ratio:4/3}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.pill{color:#fff;background:#000;border-color:#000;transition:background .2s,color .2s}.pill:hover{background:#fff;color:#000}.dark .pill{background:#fff;color:#000;border-color:#fff}.dark .pill:hover{background:#000;color:#fff}.dark :focus-visible{outline-color:#fff}.media,.gallery figure{background:#fff}.filters button:hover{border-color:#000}.project img,.gallery img{filter:none}
+
+/* Portfolio compact : les créations restent au premier plan. */
+#portfolio .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px;max-width:1320px;margin-inline:auto}
+#portfolio .project:nth-child(n){grid-column:auto;min-width:0}
+#portfolio .media{aspect-ratio:4/3}
+#portfolio .media img{object-fit:contain}
+#portfolio .meta{padding:10px 0;gap:8px}
+#portfolio .meta h3{font-size:clamp(18px,2vw,24px);line-height:1.15}
+#portfolio .meta p{line-height:1.5}
+#portfolio .arrow{font-size:21px}
+#portfolio h2{font-size:clamp(34px,4.5vw,65px)}
+/* Pages projets : lecture compacte et images intégrales, agrandissables. */
+.case-page main{max-width:1320px;margin-inline:auto}
+.case-page .case-hero{padding:30px 0 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);column-gap:40px;align-items:start}
+.case-page .back,.case-page .eyebrow{grid-column:1/-1}
+.case-page .case-hero h1{grid-column:1;grid-row:3;font-size:clamp(42px,5vw,78px);line-height:1.05;align-self:end;margin:28px 0 12px;overflow-wrap:anywhere}
+.case-page .case-hero .hero-bottom{grid-column:1;grid-row:4;align-self:start;display:block}
+.case-page .case-hero .media{grid-column:2;grid-row:3/5;aspect-ratio:4/3;max-height:380px;margin-top:24px!important}
+.case-page .case-hero .media img{object-fit:contain}
+.case-page .section{padding:30px 0}
+.case-page .gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:16px;align-items:start}
+.case-page .gallery figure:nth-child(n){grid-column:auto}
+.case-page .gallery a{display:grid;place-items:center;aspect-ratio:4/3;overflow:hidden;cursor:zoom-in}
+.case-page .gallery img{width:100%;height:100%;object-fit:contain;min-height:0}
+.case-page .section-head h2{font-size:clamp(28px,4vw,52px);line-height:1.1}
+@media(max-width:900px){#portfolio .grid,.case-page .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.case-page .case-hero{column-gap:22px}}
+@media(max-width:720px){#portfolio .grid{display:grid;gap:16px 12px}#portfolio .project{margin-bottom:0}#portfolio .meta h3{font-size:18px}#portfolio .meta p{font-size:11px}.case-page .case-hero{display:block}.case-page .case-hero .media{max-height:340px}.case-page .gallery{gap:12px}.case-page .gallery figure:nth-child(n){grid-column:auto!important}}
+@media(max-width:380px){#portfolio .grid,.case-page .gallery{grid-template-columns:1fr}}
+
+/* V5 — Visuels légèrement regrossis tout en gardant un cadrage centré et lisible. */
+#portfolio .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1240px;gap:26px 22px;align-items:start}
+#portfolio .project:nth-child(n){grid-column:auto;min-width:0;margin:0}
+#portfolio .project[hidden]{display:none}
+#portfolio .media,.case-page .case-hero .media,.case-page .gallery a{display:block;position:relative;width:100%;height:auto;min-width:0;min-height:0;aspect-ratio:4/3;overflow:hidden;background:#fff}
+#portfolio .media img,.case-page .case-hero .media img,.case-page .gallery img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;object-position:50% 50%;transform:none!important;transition:none}
+#portfolio .project:hover img{transform:none}
+.case-page main{max-width:1160px}
+.case-page .case-hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);column-gap:36px}
+.case-page .case-hero .media{width:100%;max-width:420px;max-height:none;justify-self:center;align-self:start;margin-top:24px!important}
+.case-page .case-hero .media>a{position:absolute;inset:0;display:block}
+.case-page .gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1040px;margin:18px auto 0}
+.case-page .gallery figure:nth-child(n){grid-column:auto;min-width:0}
+.case-page .gallery a{cursor:zoom-in}
+@media(max-width:900px){#portfolio .grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:100%}.case-page .gallery{grid-template-columns:repeat(3,minmax(0,1fr));max-width:100%}.case-page .case-hero .media{max-width:380px}}
+@media(max-width:720px){.case-page .case-hero{display:block}.case-page .case-hero .media{margin-inline:auto;max-width:320px}.case-page .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#portfolio .grid{gap:18px 14px}}
+@media(max-width:380px){#portfolio .grid{grid-template-columns:1fr}}
+
+/* V6 — Composition éditoriale asymétrique, échelle maîtrisée. */
+:root{--acid:#d4fa39;--button:var(--acid)}
+.pill,.dark .pill{background:var(--acid);color:#000;border-color:#000}
+.pill:hover,.dark .pill:hover{background:#000;color:#fff}
+.dark .pill:hover{border-color:#fff}
+#portfolio .grid{grid-template-columns:repeat(12,minmax(0,1fr));max-width:1160px;gap:26px 18px;align-items:start}
+#portfolio .project:nth-child(n){grid-column:span 6}
+#portfolio .project:nth-child(4n+1){grid-column:span 7}
+#portfolio .project:nth-child(4n+2){grid-column:span 5}
+#portfolio .media{aspect-ratio:4/3}
+#portfolio .media img{object-fit:contain;object-position:center}
+@media(max-width:720px){#portfolio .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}#portfolio .project:nth-child(n){grid-column:span 1}}
+@media(max-width:480px){#portfolio .grid{grid-template-columns:1fr}}
+
+/* V7 — Galeries généreuses, visionneuse immersive. */
+.case-page main{max-width:1480px}
+.case-page .case-hero .media{max-width:570px;max-height:none}
+.case-page .gallery{grid-template-columns:repeat(2,minmax(0,1fr));max-width:100%;gap:26px;margin:26px auto 0}
+.case-page .gallery a{aspect-ratio:4/3}
+.case-page .gallery img{object-fit:contain;object-position:center}
+.lightbox{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;background:#101010;color:#fff;overflow:hidden}
+.lightbox::backdrop{background:#101010}
+.lightbox[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px;padding:20px}
+.lb-top,.lb-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lb-stage{display:flex;align-items:center;justify-content:center;min-height:0;min-width:0}
+.lb-stage img{width:100%;height:100%;object-fit:contain;object-position:center}
+.lightbox button{background:transparent;color:#fff;border:1px solid #fff;border-radius:100px;padding:10px 18px;font:inherit;cursor:pointer}
+.lightbox button:hover,.lightbox button:focus-visible{background:var(--acid);color:#000;outline:2px solid var(--acid);outline-offset:3px}
+.lb-caption{font-size:13px;text-align:center}.lb-count{font:12px 'IBM Plex Mono',monospace}
+html.lb-open{overflow:hidden}
+@media(max-width:720px){.case-page .case-hero .media{max-width:100%}.case-page .gallery{grid-template-columns:1fr;gap:18px}.lightbox[open]{padding:12px}.lightbox button{padding:8px 12px}}
+
+/* V8 — Galeries carrées et régulières pour un emboîtement propre. */
+.case-page .gallery{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  max-width:1180px;
+  gap:22px;
+  align-items:stretch;
+}
+.case-page .gallery figure{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+}
+.case-page .gallery a{
+  aspect-ratio:1/1;
+  background:#fff;
+}
+.case-page .gallery img{
+  object-fit:cover;
+  object-position:center;
+}
+.case-page .gallery figcaption{
+  padding:8px 4px 0;
+}
+@media(max-width:980px){
+  .case-page .gallery{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    max-width:100%;
+  }
+}
+@media(max-width:520px){
+  .case-page .gallery{
+    grid-template-columns:1fr;
+    gap:16px;
+  }
+}
+
+/* V9 — Accueil uniquement : mosaïque éditoriale serrée, sans modifier les pages projets. */
+#portfolio .grid{grid-template-columns:repeat(12,minmax(0,1fr));max-width:1280px;gap:8px;grid-auto-flow:row;align-items:stretch}
+#portfolio .project:nth-child(n){grid-column:span 6;position:relative;display:block;overflow:hidden;isolation:isolate}
+#portfolio .project:nth-child(4n+1){grid-column:span 7}
+#portfolio .project:nth-child(4n+2){grid-column:span 5}
+#portfolio .project[hidden]{display:none}
+#portfolio .media{aspect-ratio:auto;height:clamp(235px,29vw,390px);background:#fff}
+#portfolio .media img{object-fit:cover;object-position:center}
+/* Points focaux ajustés d'après la capture, sans modifier les cadres. */
+#portfolio .project[href$="amano.html"] .media img{object-position:50% 62%}
+#portfolio .project[href$="valerian.html"] .media img{object-position:50% 50%}
+#portfolio .project[href$="sipmysign.html"] .media img{object-position:50% 50%}
+#portfolio .project[href$="brut.html"] .media img{object-position:50% 50%}
+#portfolio .project[href$="magazine.html"] .media img{object-position:50% 50%}
+#portfolio .project[href$="affichevoiture.html"] .media img{object-position:50% 58%}
+#portfolio .meta{position:absolute;inset:auto 0 0;z-index:1;align-items:end;padding:36px 16px 14px;border:0;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.78));gap:8px}
+#portfolio .meta h3{font-size:clamp(19px,2.2vw,29px);line-height:1.05}
+#portfolio .meta p{font-size:11px;margin:5px 0 0;line-height:1.3}
+#portfolio .arrow{font-size:25px;line-height:1}
+#portfolio .project:focus-visible{outline-offset:-4px;outline-color:var(--acid)}
+@media(max-width:720px){#portfolio .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#portfolio .project:nth-child(n){grid-column:span 1}#portfolio .media{height:clamp(165px,37vw,265px)}#portfolio .meta{padding:26px 9px 9px}#portfolio .meta h3{font-size:18px}#portfolio .meta p{font-size:10px}#portfolio .arrow{font-size:18px}}
+@media(max-width:480px){#portfolio .grid{grid-template-columns:1fr}#portfolio .media{height:auto;aspect-ratio:4/3}}
